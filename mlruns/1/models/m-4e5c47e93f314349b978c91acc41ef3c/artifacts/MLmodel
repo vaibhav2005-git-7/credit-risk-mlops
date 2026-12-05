@@ -1,0 +1,22 @@
+artifact_path: file:C:/Users/Admin/Desktop/credit-risk-mlops/mlruns/1/models/m-4e5c47e93f314349b978c91acc41ef3c/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.13.2
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.2.0
+mlflow_version: 3.18.0
+model_id: m-4e5c47e93f314349b978c91acc41ef3c
+model_size_bytes: 211984
+model_uuid: m-4e5c47e93f314349b978c91acc41ef3c
+prompts: null
+run_id: 04e53479a36c47e294eb39f3a207b45b
+utc_time_created: '2026-12-05 11:18:27.350719'
