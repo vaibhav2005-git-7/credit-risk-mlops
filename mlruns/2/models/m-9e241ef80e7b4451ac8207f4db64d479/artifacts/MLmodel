@@ -1,0 +1,24 @@
+artifact_path: file:C:/Users/Admin/Desktop/credit-risk-mlops/mlruns/2/models/m-9e241ef80e7b4451ac8207f4db64d479/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.2
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.18.0
+model_id: m-9e241ef80e7b4451ac8207f4db64d479
+model_size_bytes: 8850754
+model_uuid: m-9e241ef80e7b4451ac8207f4db64d479
+prompts: null
+run_id: 30de63743c594849854a48b0f0359ccc
+utc_time_created: '2026-12-06 06:31:42.985207'
