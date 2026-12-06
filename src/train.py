@@ -27,7 +27,7 @@ for col in df.select_dtypes(include='object').columns:
 df['Risk'] = ((df['Credit amount'] > df['Credit amount'].median()) & 
               (df['Duration'] > df['Duration'].median())).astype(int)
 
-X = df.drop(['Risk', 'Credit amount', 'Duration'], axis=1)
+X = df.drop(['Risk', 'Credit amount', 'Duration','Sex'], axis=1)
 y = df['Risk']
 
 # Split data into training and testing sets

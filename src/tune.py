@@ -19,7 +19,7 @@ for col in df.select_dtypes(include='object').columns:
 df['Risk'] = ((df['Credit amount'] > df['Credit amount'].median()) &
               (df['Duration'] > df['Duration'].median())).astype(int)
 
-X = df.drop(['Risk', 'Credit amount', 'Duration'], axis=1)
+X = df.drop(['Risk', 'Credit amount', 'Duration', 'Sex'], axis=1)
 y = df['Risk']
 
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
